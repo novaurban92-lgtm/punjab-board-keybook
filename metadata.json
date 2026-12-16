@@ -1,0 +1,6 @@
+{
+  "name": "Punjab Board Keybook",
+  "description": "Beginner-friendly Punjab Board educational keybook app for 9th and 10th Class students with chapter-wise notes, solved exercises, MCQs, short and long questions, important questions, past papers, search, and bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

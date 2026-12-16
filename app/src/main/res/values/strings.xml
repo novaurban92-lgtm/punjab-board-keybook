@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Punjab Board Keybook</string>
+    <string name="tagline_board">Punjab Curriculum &amp; Textbook Board</string>
+    <string name="home_welcome_title">Smart Study Guide for Matric</string>
+    <string name="home_welcome_subtitle">Chapter notes, solved exercises, MCQs &amp; BISE past papers in one place.</string>
+    <string name="class_9_title">9th Class</string>
+    <string name="class_9_subtitle">Matric Part I • Science &amp; Arts</string>
+    <string name="class_10_title">10th Class</string>
+    <string name="class_10_subtitle">Matric Part II • Board Exam Prep</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_prep">Past Papers</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_bookmarks">Saved</string>
+    <string name="search_hint">Search chapters, MCQs, definitions, past papers…</string>
+    <string name="bookmarks_empty_title">No Saved Items Yet</string>
+    <string name="bookmarks_empty_body">Tap the bookmark icon on any chapter, question, or past paper to save it for quick revision.</string>
+</resources>
